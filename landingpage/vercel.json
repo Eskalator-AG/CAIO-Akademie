@@ -1,9 +1,18 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/Buch", "destination": "/buch" }
+    { "source": "/Buch", "destination": "/buch" },
+    { "source": "/dl/:token", "destination": "https://mmpayklgbljiuziyfchn.supabase.co/functions/v1/caio-download?t=:token" },
+    { "source": "/link-anfordern", "destination": "https://eskalator-prozesse.app.n8n.cloud/webhook/caio-link-anfordern-2545501b78e2" }
   ],
   "headers": [
+    {
+      "source": "/(download|dl)/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" },
+        { "key": "Cache-Control", "value": "private, no-store" }
+      ]
+    },
     {
       "source": "/assets/(.*)",
       "headers": [
