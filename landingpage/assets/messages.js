@@ -26,8 +26,8 @@ window.CAIO_MESSAGES = {
       sub: 'Mit den ersten zehn Gesprächen als Vorlage: Chefin, Team, Anbieter, Betriebsrat. 85 Seiten, 18 Kapitel, 8 Praxis-Anhänge.'
     },
     foerderung: {
-      h1Pre: 'Das Handbuch für 17,50 €. ', h1Em: 'Die Ausbildung danach ist förderfähig.', h1Post: '',
-      sub: 'Stufe 1 zum Beispiel über das KOMPASS-Programm für Solo-Selbständige mit bis zu 90 %. Welcher Weg für dich passt, klären wir im Erstgespräch.'
+      h1Pre: 'Das Handbuch für 17,50 €. ', h1Em: 'Stufe 1 danach ist förderfähig.', h1Post: '',
+      sub: 'Für Solo-Selbständige über das Bundesprogramm KOMPASS mit bis zu 90 % (max. 4.500 €, Scheck vor Buchung). Ob das für dich passt, klären wir im Erstgespräch.'
     }
   },
   b: {
@@ -48,8 +48,12 @@ window.CAIO_MESSAGES = {
       sub: 'Mit 20 Messgrößen aus der Kennzahlen-Bibliothek und 25 Nutzenfällen zum direkten Abgleich.'
     },
     foerderung: {
-      h1Pre: 'Das Handbuch für 17,50 €. ', h1Em: 'Die Qualifizierung danach ist förderfähig.', h1Post: '',
-      sub: 'Je nach Weg mit 30 bis 100 %, etwa über INQA-Coaching, BAFA-Beratungsförderung oder regionale Programme. Welcher Weg für Ihr Unternehmen passt, klären wir im Erstgespräch.'
+      // STILLGELEGT: Schlüssel bleibt im Code, aber ohne Anzeige schalten.
+      // Grund (legal): Für Unternehmen mit Beschäftigten gibt es heute keinen
+      // tragfähigen Förderweg für die Stufen (KOMPASS max. 1 VZÄ; INQA und BAFA fördern keine Kurse).
+      // Falls doch aktiviert, nur diese Fassung — kein Prozentwert in der Anzeige:
+      h1Pre: 'Das Handbuch für 17,50 €. ', h1Em: 'Fördermöglichkeiten prüfen wir mit Ihnen.', h1Post: '',
+      sub: 'Ob ein Programm für Ihr Unternehmen in Frage kommt, klären wir im kostenfreien Erstgespräch.'
     }
   }
 };
